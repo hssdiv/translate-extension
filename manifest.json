@@ -1,0 +1,17 @@
+{
+  "name": "Google Translate Recent Tranlsations Amount",
+  "description": "Google Translate Extension to increase a number of recent languages",
+  "permissions": ["storage", "tabs"],
+  "version": "1.0",
+  "manifest_version": 3,
+  "action": {
+    "default_popup": "popup.html",
+    "default_icon": "icon.png"
+  },
+  "content_scripts": [
+    {
+      "matches": ["https://translate.google.com/*"],
+      "js": ["contentScript.js"]
+    }
+  ]
+}
